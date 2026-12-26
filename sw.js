@@ -1,7 +1,7 @@
 // Кеш только для этой установки. Игровые данные хранятся отдельно в IndexedDB.
 const own='skto-circle:'+self.registration.scope+':';
-const hashes={"apple-touch-icon.png":"bd568ded42cce76c568990546e3aeb7eccd5d15f1683f95d0f17831694185793","icon-192.png":"5a6575807c1ee4fbb6c27148743a12c00b2d81586624f3f829e6f0698b3ffc39","icon-512.png":"27076f883b8f51c7bc2b95c169edfd241087d4fbc9d1a93730cb37cdf76549fe","icon-maskable-512.png":"cb7d898cfef12a7bcfcb9987af8e0dc581cc357a4af76db6600382cd82ed5cce","index.html":{"head":"b9117ee9e92e2380158bfb32a532bde45c35617b008db3d5a96883f714a63b61","body":"34d0d125fa580185bd64d9b23f4bd1d8df29ab558ef213951e3b169b20d0d520"},"manifest.webmanifest":"79432b9a65b3fe6b23f965004f93557292771802b59cf805addf9f8cfd46a179"};
-const version=own+'1.8.1-208e0e06cf3963';
+const hashes={"apple-touch-icon.png":"bd568ded42cce76c568990546e3aeb7eccd5d15f1683f95d0f17831694185793","icon-192.png":"5a6575807c1ee4fbb6c27148743a12c00b2d81586624f3f829e6f0698b3ffc39","icon-512.png":"27076f883b8f51c7bc2b95c169edfd241087d4fbc9d1a93730cb37cdf76549fe","icon-maskable-512.png":"cb7d898cfef12a7bcfcb9987af8e0dc581cc357a4af76db6600382cd82ed5cce","index.html":{"head":"1e3ec368401af2990ce30ba9f630f4b5bdf52f1f4a860cd5e65a0a3b9bdb8df2","body":"5e549700f7f8aff2761042b4614289aa4401ec6e0f790bfb0b655f7b7f7a55de"},"manifest.webmanifest":"79432b9a65b3fe6b23f965004f93557292771802b59cf805addf9f8cfd46a179"};
+const version=own+'1.9.2-f51a2c660d9ca2';
 const base=self.registration.scope;
 const route=path=>new URL(path,base).href;
 // Платформа может вставить свои служебные теги до или после игры.
